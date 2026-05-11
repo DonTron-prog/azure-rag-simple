@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+.codex/
+.agents/
+data/document_list.json
+data/documents/*
+!data/documents/.gitkeep
+data/index/
+*.faiss
+runs/
+.ipynb_checkpoints/

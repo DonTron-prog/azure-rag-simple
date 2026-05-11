@@ -1,0 +1,23 @@
+[
+  {
+    "doc_id": "policy-2024-leave",
+    "doc_type": "Policy",
+    "title": "Company Leave Policy 2024",
+    "date": "2024-02-01",
+    "file": "policy-2024-leave.pdf"
+  },
+  {
+    "doc_id": "handbook-onboarding",
+    "doc_type": "Handbook",
+    "title": "New Hire Onboarding Handbook",
+    "date": "2024-06-12",
+    "file": "handbook-onboarding.pdf"
+  },
+  {
+    "doc_id": "ac-25-7d",
+    "doc_type": "AdvisoryCircular",
+    "title": "AC 25-7D — Flight Test Guide for Transport Category Airplanes",
+    "date": "2018-05-04",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25-7D.pdf"
+  }
+]
